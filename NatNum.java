@@ -9,5 +9,7 @@ int sum=0;
              sum+=i;
  }
 System.out.print("the sum is:"+sum);
+System.out.print(" Am get modified");
+
 }
 }
